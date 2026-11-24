@@ -10,6 +10,12 @@ export type SelectedItem = {
 
 export const selectedWork: SelectedItem[] = [
   {
+    title: 'Inference-as-Data',
+    year: '2026→',
+    blurb: 'NASA ESDS AI Innovation award ($140K). An AI pipeline that turns disaster alerts into published satellite data products: LLM agents triage alert feeds, dispatch Prithvi-EO foundation-model inference, and write STAC metadata, with human review for low-confidence results.',
+    role: 'Principal Investigator',
+  },
+  {
     title: 'U.S. Greenhouse Gas Center',
     year: '2023→',
     blurb: 'Public NASA platform for cataloging and visualizing U.S. greenhouse gas datasets across satellite, airborne, and in-situ sources.',

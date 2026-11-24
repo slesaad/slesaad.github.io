@@ -1,4 +1,4 @@
-/* Print stylesheet — optimized for /resume to print on a single US-Letter page. */
+/* Print stylesheet — optimized for printing /resume on US-Letter pages. */
 @media print {
   @page {
     size: letter;
@@ -56,6 +56,13 @@
   .resume-content h3 {
     font-size: 11pt;
     margin: 8px 0 2px;
+  }
+
+  .resume-content strong,
+  .resume-content em,
+  .resume-content h2,
+  .resume-content h3 {
+    color: black !important;
   }
 
   .resume-content ul {

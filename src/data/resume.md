@@ -6,10 +6,15 @@ slesaad@gmail.com | (256) 513-2007 | Huntsville, AL | [GitHub](http://github.com
 
 ### NASA / University of Alabama in Huntsville (UAH) — Jun. 2020 – Present
 
-*Computer Scientist / Software Engineer (Promoted through Level VI) — Huntsville, AL*
+*Principal Research Scientist IV | Jul. 2026 – Present — Huntsville, AL*
 
-* Lead engineer for multiple cloud-native Earth science platforms supporting cataloging, visualization, and analysis of large geospatial datasets (e.g., U.S. Greenhouse Gas Center, VEDA, MAAP).
-* Designed and implemented high-performance geospatial visualization UIs using React and modern WebGL-based tooling (Mapbox GL, Deck.gl, Cesium), enabling interactive exploration of large-scale Earth science datasets.
+*Computer Scientist / Software Engineer (Promoted from Level I through Level VI) | Jun. 2020 – Jul. 2026*
+
+* Principal Investigator on *Inference-as-Data*, a $140K NASA ESDS AI Innovation award (2026–2027): an AI pipeline that turns disaster alerts into published satellite data products using LLM agents and Prithvi-EO foundation-model inference.
+* Lead engineer for multiple cloud-native Earth science platforms supporting cataloging, visualization, and analysis of large geospatial datasets (e.g., U.S. Greenhouse Gas Center, VEDA, MAAP), and UAH technical lead for NASA's Data System Evolution platforms.
+* Designed and implemented high-performance geospatial visualization UIs using React and modern WebGL-based tooling (Mapbox GL, Deck.gl, Cesium, custom GLSL shaders), including the MMGIS map dashboards for NASA's Disasters and Air Quality portals, enabling interactive exploration of large-scale Earth science datasets.
+* Built the public UIs for "Composite", NASA / IBM's Prithvi-EO geospatial AI foundation model
+ on-demand inference portal.
 * Designed and operated AWS-based geospatial data pipelines using STAC metadata, Cloud Optimized GeoTIFFs (COGs), tiling services, and serverless/containerized workloads.
 * Implemented infrastructure-as-code (AWS CDK, Terraform) and CI/CD pipelines (GitHub Actions) to automate deployments across multiple environments.
 * Developed and maintained APIs and data services (FastAPI, Django; REST/GraphQL) backed by Postgres, DynamoDB, and Neo4j.
@@ -65,11 +70,12 @@ slesaad@gmail.com | (256) 513-2007 | Huntsville, AL | [GitHub](http://github.com
 
 ## SKILLS, INTERESTS & AWARDS
 
-* **Technologies:** Python, FastAPI, JavaScript, React, Deck.gl, Mapbox GL, WebGL, AWS (S3, Lambda, ECS, Step Functions, API Gateway, CloudFront, RDS, DynamoDB, Cognito, MWAA), CDK, Terraform, Docker, GitHub Actions
+* **Technologies:** Python, Go, FastAPI, JavaScript, React, Deck.gl, Mapbox GL, WebGL, AWS (S3, Lambda, ECS, Step Functions, API Gateway, CloudFront, RDS, DynamoDB, Cognito, MWAA), CDK, Terraform, Docker, Kubernetes, GitHub Actions
   * *Geospatial*: STAC, TiTiler, COG, rasterio, xarray, zarr, shapefiles, mapping services (WMTS/WMS/XYZ), ArcGIS, QGIS, GDAL
-* **Skills:** System design; technical decision-making; cross-team collaboration; mentoring engineers; roadmap planning
+* **Skills:** Grant writing; system design; technical decision-making; cross-team collaboration; mentoring engineers; roadmap planning
 * **Interests:** Making art (comics, painting, sketching); interior design; 3D modeling & 3D printing; smart home automation; DIY building & fabrication; traveling; U.S. national parks; sustainability & eco-conscious living; plants, gardening, and native plant ecology.
 * **Awards:**
+  * NASA ESDS AI Innovation award, PI (2026)
   * NASA Comet Award (2023)
   * NASA Marshall Innovation Team Awards (2021, 2021)
   * AAUW International Fellowships (2018, 2019)
